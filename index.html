@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Code To Image Converter</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= Header ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-code"></i>
+            </div>
+
+            <h2>Code To Image Converter</h2>
+
+        </div>
+
+        <div class="header-buttons">
+
+            <button class="theme-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button class="export-btn">
+                <i class="fa-solid fa-download"></i>
+                Export PNG
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- ================= Main ================= -->
+
+    <main>
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <!-- Source Code -->
+
+            <section class="card">
+
+                <h3>SOURCE CODE</h3>
+
+                <select id="language">
+
+                    <option>JavaScript</option>
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>Java</option>
+                    <option>Python</option>
+                    <option>C</option>
+                    <option>C++</option>
+
+                </select>
+
+                <textarea id="editor">
+
+const greeting = "Hello World!";
+
+console.log(greeting);
+
+// Create something beautiful today.
+
+function generateImage(code){
+
+    return "🚀 Image Exported!";
+
+}
+
+                </textarea>
+
+            </section>
+
+            <!-- Theme -->
+
+            <section class="card">
+
+                <h3>THEME</h3>
+
+                <select id="theme">
+
+                    <option>VS Code Dark</option>
+                    <option>Dracula</option>
+                    <option>Monokai</option>
+                    <option>GitHub Dark</option>
+
+                </select>
+
+            </section>
+
+            <!-- Window -->
+
+            <section class="card">
+
+                <h3>WINDOW FRAME</h3>
+
+                <div class="window-buttons">
+
+                    <button class="active">macOS</button>
+                    <button>Windows</button>
+                    <button>None</button>
+
+                </div>
+
+            </section>
+
+            <!-- Font -->
+
+            <section class="card">
+
+                <h3>FONT SIZE</h3>
+
+                <input
+                    type="range"
+                    min="12"
+                    max="24"
+                    value="16"
+                    id="fontSize">
+
+            </section>
+
+            <!-- Padding -->
+
+            <section class="card">
+
+                <h3>PADDING</h3>
+
+                <input
+                    type="range"
+                    min="20"
+                    max="100"
+                    value="40"
+                    id="padding">
+
+            </section>
+
+            <!-- Radius -->
+
+            <section class="card">
+
+                <h3>BORDER RADIUS</h3>
+
+                <input
+                    type="range"
+                    min="0"
+                    max="40"
+                    value="18"
+                    id="radius">
+
+            </section>
+
+            <!-- Shadow -->
+
+            <section class="card">
+
+                <h3>SHADOW</h3>
+
+                <input
+                    type="range"
+                    min="0"
+                    max="50"
+                    value="25"
+                    id="shadow">
+
+            </section>
+
+            <!-- Filename -->
+
+            <section class="card">
+
+                <h3>FILE NAME</h3>
+
+                <input
+                    type="text"
+                    id="filename"
+                    value="script.js">
+
+            </section>
+
+            <!-- Background -->
+
+            <section class="card">
+
+                <h3>BACKGROUND</h3>
+
+                <input
+                    type="color"
+                    id="bg1"
+                    value="#7C3AED">
+
+                <input
+                    type="color"
+                    id="bg2"
+                    value="#2563EB">
+
+            </section>
+
+        </aside>
+
+        <!-- Preview -->
+
+        <section class="preview-section">
+
+            <h3>PREVIEW</h3>
+
+            <div class="preview-background">
+
+                <div id="codeCard">
+
+                    <div class="window-bar">
+
+                        <div class="dots">
+
+                            <span class="red"></span>
+                            <span class="yellow"></span>
+                            <span class="green"></span>
+
+                        </div>
+
+                        <div id="previewFileName">
+
+                            script.js
+
+                        </div>
+
+                    </div>
+
+                    <pre id="preview">
+
+<code>
+
+const greeting = "Hello World!";
+
+console.log(greeting);
+
+// Create something beautiful today.
+
+function generateImage(code){
+
+    return "🚀 Image Exported!";
+
+}
+
+</code>
+
+                    </pre>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -19,6 +19,16 @@ Designed with a clean and responsive interface, this project is perfect for deve
 - ⚡ Real-Time Preview
 - 🎯 Clean & Modern UI
 
+
+
+🖼️ Preview 
+<img width="1387" height="757" alt="Screenshot 2026-07-08 at 11 14 44 PM" src="https://github.com/user-attachments/assets/6b366cb6-6e0e-4b5a-92f1-37bf2c7bef5e" />
+
+
+<img width="1422" height="762" alt="Screenshot 2026-07-08 at 11 15 05 PM" src="https://github.com/user-attachments/assets/8f3ebcf7-848c-49da-bff0-80be9f2e2eb5" />
+
+
+
 ## 🛠️ Technologies Used
 
 - HTML5
@@ -44,9 +54,5 @@ Designed with a clean and responsive interface, this project is perfect for deve
 - Drag & Drop code files
 - Auto language detection
 - Custom fonts
-- Save & Load user presets
-- High-resolution image export
 
-## 📄 License
 
-This project is open-source and available under the MIT License.
